@@ -1,29 +1,27 @@
-# DietSense · Coaching platform concept
+# DietSense · Can a client and a coach find a workable time?
 
-DietSense began as a team concept for connecting clients with fitness and nutrition coaches. This checkout preserves the first React screen.
+At Next 36 in Canada, I worked with Dandi Feng and Hannah Liu on a marketplace concept connecting clients with personal trainers and nutritionists. For me, the useful design exercise was deciding how little information each side would need to decide whether to start a conversation.
 
-I explored the idea with Dandi Feng and Hannah Liu through Next 36 in Canada. The product question was how to help a potential client decide whether a coach's availability and approach suited their goals before making contact.
+[The React screen](src/App.js) welcomes the visitor. [The navigation bar](src/components/ButtonAppBar.js) places Login and Logout side by side. Neither button has an action attached. This is where the public prototype ends.
 
-## What would bring a client back?
+## The first match I would test
 
-Imagine a client looking for a coach who can meet in the evening and work around a changing schedule. Before browsing a catalog, the client needs to know whether the platform can help express those constraints. The welcome screen is the first opportunity to make the next action obvious.
+Suppose a client works changing shifts. Two coaches both advertise evening availability.
 
-A quick design review can start from the navigation. Ask a first-time visitor where they would describe their goals and what information they would expect before contacting a coach. Record the first thing they point to. This is a proposed usability exercise.
+| Fictional profile | Can the client judge the fit? |
+|---|---|
+| “Available evenings” | A recurring weekly commitment could still be required. |
+| “Tuesday or Thursday after 6, choose each week” | The client can compare two concrete times with the next shift schedule. |
 
-## Implementation
+The second profile asks a little more of the coach. I would test whether that extra detail lets the client choose a slot before asking either person to create an account. Matching, scheduling and a working backend remain open design work.
 
-The [root component](src/App.js) renders the [application bar](src/components/ButtonAppBar.js) and a welcome panel. [The package manifest](package.json) describes the frontend dependencies. The original proposal also mentioned Go and MongoDB.
-
-Use a compatible React Scripts environment and run the client locally. The project has no committed dependency lockfile, so record the versions used if restoring the build.
-
-## Run locally
+<details>
+<summary>Open the welcome screen</summary>
 
 ```sh
 npm install && npm start
 ```
 
-## Prototype scope
+Use a compatible React Scripts environment and record installed versions because this snapshot has no committed lockfile. See [package.json](package.json) for frontend dependencies. Go and MongoDB were part of the proposal. The welcome page runs as a React client.
 
-The visible milestone is a branded welcome screen with navigation. The coaching marketplace, matching logic and backend are outside the committed implementation.
-
-If the project resumes, a useful next milestone is a single fictional coach profile and a clear route back to the welcome screen. That would make navigation testable before introducing real client data.
+</details>
